@@ -28,31 +28,31 @@ Adding line templates can't be any easier.
 
 5. Prepare the name of the lines.
 
-```json
-{
-    "saopaulometro": [
-        {
-            "filename": "sp1",
-            "name": {
-                "en": "Line 1",
-                "pt": "Linha 1",
-                "zh-Hans": "1号线",
-                "zh-Hant": "1號線"
-            }
-        },
-        {
-            "filename": "sp2",
-            "name": {
-                "en": "Line 2",
-                "pt": "Linha 2",
-                "zh-Hans": "2号线",
-                "zh-Hant": "2號線"
-            }
-        },
-        ...
-    ]
-}
-```
+    ```json
+    {
+        "saopaulometro": [
+            {
+                "filename": "sp1",
+                "name": {
+                    "en": "Line 1",
+                    "pt": "Linha 1",
+                    "zh-Hans": "1号线",
+                    "zh-Hant": "1號線"
+                }
+            },
+            {
+                "filename": "sp2",
+                "name": {
+                    "en": "Line 2",
+                    "pt": "Linha 2",
+                    "zh-Hans": "2号线",
+                    "zh-Hant": "2號線"
+                }
+            },
+            ...
+        ]
+    }
+    ```
 
     > `saopaulometro` is the abbreviation of the metro. (São Paulo Metro for this case.)
 
