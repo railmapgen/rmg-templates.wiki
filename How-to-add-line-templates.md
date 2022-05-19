@@ -60,4 +60,4 @@ Adding line templates can't be any easier.
 
     > Line names in English, and their own language (mandatory if applicable), and any more if you like (optional).
 
-6. [Open an issue](https://github.com/railmapgen/rmg/issues/new) with text in steps 4 and 5 and a compressed file with JSON lines.
+6. [Open an issue](https://github.com/railmapgen/rmg-templates/issues/new) with text in steps 4 and 5 and a compressed file with JSON lines.
