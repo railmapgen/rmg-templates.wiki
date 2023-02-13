@@ -1,6 +1,6 @@
 Hi, welcome to RMG Templates.
 
-Since most palettes from RMG are submitted by contributors who support us, to speed our process to accept any new templates contribution, we introduced our [interactive templates website](https://railmapgen.github.io/rmg-templates/) so you can now add or update templates of new or existing cities. Our bot will also simplify the process to open a change request.
+Since most templates from RMG are submitted by contributors who support us, to speed our process to accept any new templates contribution, we introduced our [interactive templates website](https://railmapgen.github.io/rmg-templates/) so you can now add or update templates of new or existing cities. Our bot will also simplify the process to open a change request.
 
 The below part will help you understand how to use this interactive templates library and submit your templates correctly.
 
