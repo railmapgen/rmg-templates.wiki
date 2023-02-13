@@ -1,10 +1,22 @@
+Hi, welcome to RMG Templates.
+
+Since most palettes from RMG are submitted by contributors who support us, to speed our process to accept any new templates contribution, we introduced our [interactive templates website](https://railmapgen.github.io/rmg-templates/) so you can now add or update templates of new or existing cities. Our bot will also simplify the process to open a change request.
+
+The below part will help you understand how to use this interactive templates library and submit your templates correctly.
+
+## Interactive template library
+
+Working in progress.
+
+## Legacy contribution process
+
 Adding line templates can't be any easier.
 
 1. Work on your line on the webpage.
 
 2. Save it from `Downloads` -> `Configuration file`.
 
-3. Packages them to a compressed file and upload it in the issue comments.
+3. Packages them into a compressed file and upload them in the issue comments.
 
 4. Prepare the name of the metro.
 
