@@ -2,6 +2,8 @@ This checklist helps ensure all community-submitted templates meet our standards
 
 # English Version
 
+Please copy the following content to the issue, and select available items.
+
 ```markdown
 ## Basic Requirements
 - [ ] A Pull Request has been created and linked to the relevant issue.
@@ -21,18 +23,15 @@ This checklist helps ensure all community-submitted templates meet our standards
 - [ ] Sensible and consistent spacing is used in the template.
 
 ## Others
-- [ ] This is an issue of the lines newly submitted.
-- [ ] This is the issue of updates to the existing lines.
-- [ ] The updates submitted are incremental rather than a complete overhaul.
-- [ ] There's no other issues of the lines submitted earlier pass the review.
-
 - [ ] The submission type is new line submission.
 - [ ] The submission type is update to existing lines.
 - [ ] If this is an update, the changes are incremental rather than a complete replacement unless explicitly intended as such.
 - [ ] There are no other issues submitted earlier of these same lines that have passed review.
 ```
 
-# Simplified Chinese
+# 简体中文版本
+
+请将以下内容复制至议题中，并选中适用的项目。
 
 ```markdown
 ## 基本要求
@@ -60,6 +59,8 @@ This checklist helps ensure all community-submitted templates meet our standards
 ```
 
 # Traditional Chinese
+
+請將以下內容複製至議題中，並選中適用的項目。
 
 ```markdown
 ## 基本要求
