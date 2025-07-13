@@ -1,8 +1,21 @@
 This checklist helps ensure all community-submitted templates meet our standards for quality and accuracy.
 
-# English Version
+# Usage
 
-Please copy the following content to the issue, and select available items.
+Please copy the following `Markdown` content to the issue, and select available items.
+
+> ```markdown
+> - [ ] not selected
+> - [x] selected
+> ```
+
+> will be displayed as
+
+> - [ ] not selected
+> - [x] selected
+
+
+# English Version
 
 ```markdown
 ## Basic Requirements
