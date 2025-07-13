@@ -58,7 +58,7 @@ Please copy the following content to the issue, and select available items.
 - [ ] 没有任何更早提交的议题井已通过审核的相同线路的提交。
 ```
 
-# Traditional Chinese
+# 繁體中文版本
 
 請將以下內容複製至議題中，並選中適用的項目。
 
