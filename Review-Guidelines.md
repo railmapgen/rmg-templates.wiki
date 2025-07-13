@@ -2,6 +2,7 @@ This checklist helps ensure all community-submitted templates meet our standards
 
 # English Version
 
+```markdown
 ## Basic Requirements
 - [ ] A Pull Request has been created and linked to the relevant issue.
 - [ ] All lines are officially open or to be open, verified by:
@@ -29,10 +30,11 @@ This checklist helps ensure all community-submitted templates meet our standards
 - [ ] The submission type is update to existing lines.
 - [ ] If this is an update, the changes are incremental rather than a complete replacement unless explicitly intended as such.
 - [ ] There are no other issues submitted earlier of these same lines that have passed review.
-
+```
 
 # Simplified Chinese
 
+```markdown
 ## 基本要求
 - [ ] 已为该议题创建并链接了 Pull Request (拉取请求)。
 - [ ] 提交內容中的路线已向公众开放，或即将开放。由以下方式验证：
@@ -55,9 +57,11 @@ This checklist helps ensure all community-submitted templates meet our standards
 - [ ] 提交类型为现有线路更新。
 - [ ] 如果这是更新，则更改应是增量式的，而非完整替换，除非明确意图如此。
 - [ ] 没有任何更早提交的议题井已通过审核的相同线路的提交。
+```
 
 # Traditional Chinese
 
+```markdown
 ## 基本要求
 - [ ] 已為該議題創建並連結了 Pull Request (拉取請求)。
 - [ ] 提交內容中路線已向公眾開放，或即將開放。由以下方式驗證：
@@ -80,3 +84,4 @@ This checklist helps ensure all community-submitted templates meet our standards
 - [ ] 提交類型為現有路線更新。
 - [ ] 如果這是更新，則更改應是增量式的，而非完整替換，除非明確意圖如此。
 - [ ] 沒有任何更早提交的議題並已通過審核的相同路線的提交。
+```
