@@ -40,6 +40,12 @@ Please copy the following `Markdown` content to the issue, and select available 
 - [ ] The submission type is update to existing lines.
 - [ ] If this is an update, the changes are incremental rather than a complete replacement unless explicitly intended as such.
 - [ ] There are no other issues submitted earlier of these same lines that have passed review.
+
+## Result
+
+Passed lines: 
+
+Notes: 
 ```
 
 # 简体中文版本
@@ -69,6 +75,12 @@ Please copy the following `Markdown` content to the issue, and select available 
 - [ ] 提交类型为现有线路更新。
 - [ ] 如果这是更新，则更改应是增量式的，而非完整替换，除非明确意图如此。
 - [ ] 没有任何更早提交的议题井已通过审核的相同线路的提交。
+
+## 结果
+
+通过的线路：
+
+备注：
 ```
 
 # 繁體中文版本
@@ -98,4 +110,10 @@ Please copy the following `Markdown` content to the issue, and select available 
 - [ ] 提交類型為現有路線更新。
 - [ ] 如果這是更新，則更改應是增量式的，而非完整替換，除非明確意圖如此。
 - [ ] 沒有任何更早提交的議題並已通過審核的相同路線的提交。
+
+## 結果
+
+通過的线路：
+
+備註：
 ```
