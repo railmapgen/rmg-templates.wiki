@@ -1,6 +1,6 @@
 This checklist helps ensure all community-submitted templates meet our standards for quality and accuracy.
 
-[Earn Subscriptions Through Community Reviews | 社群審核賺取訂閱 | 社区审核赢取订阅](https://github.com/railmapgen/railmapgen.github.io/wiki/Earn-Subscriptions-Through-Community-Reviews-%7C-社群審核賺取訂閱-%7C-社区审核赢取订阅)
+[Earn Subscriptions Through Community Reviews | 社群審核賺取訂閱 | 社区审核赢取订阅](https://github.com/railmapgen/railmapgen.github.io/wiki/Earn-Subscriptions-Through-Community-Reviews)
 
 # English Version
 
