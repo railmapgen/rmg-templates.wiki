@@ -1,6 +1,14 @@
 This checklist helps ensure all community-submitted templates meet our standards for quality and accuracy.
 
-# Usage
+# English Version
+
+## Before you start
+
+1. Community review requires a valid GitHub account. This is useful when you need to redeem your subscription later.
+1. You need a connection to the (real) Internet to open the 'review link' in the Pull Request.
+1. Each issue needs **at most 3** community reviews. Any review exceeding the limit will not count towards your progress.
+
+## Usage
 
 Please copy the following `Markdown` content to the issue, and select available items.
 
@@ -14,10 +22,9 @@ Please copy the following `Markdown` content to the issue, and select available 
 > - [ ] not selected
 > - [x] selected
 
-
-# English Version
-
 ```markdown
+# Community Review
+
 ## Basic Requirements
 - [ ] A Pull Request has been created and linked to the relevant issue.
 - [ ] All lines are officially open or to be open, verified by:
@@ -50,9 +57,29 @@ Notes:
 
 # 简体中文版本
 
-请将以下内容复制至议题中，并选中适用的项目。
+## 在开始之前
+
+1. 社区审核需要一个有效的 GitHub 账号。您在日后兑换订阅时亦会使用这个账号。
+1. 您需要连接至互联网以使用拉取请求中的「审核链接」。
+1. 每个议题需要**最多3个**社区审核。超出限额的审核结果将不会计算在您的进度中。
+
+## 使用方法
+
+请将以下的 `Markdown` 内容复制至议题中，并选中适用的项目。
+
+> ```markdown
+> - [ ] 未选中
+> - [x] 未选中
+> ```
+
+> 将会显示为
+
+> - [ ] 未选中
+> - [x] 已选中
 
 ```markdown
+# Community Review
+
 ## 基本要求
 - [ ] 已为该议题创建并链接了 Pull Request (拉取请求)。
 - [ ] 提交內容中的路线已向公众开放，或即将开放。由以下方式验证：
@@ -85,9 +112,29 @@ Notes:
 
 # 繁體中文版本
 
-請將以下內容複製至議題中，並選中適用的項目。
+## 在開始之前
+
+1. 社群審查需要一个有效的 GitHub 賬戶。閣下在日後換領訂閱時亦會使用該賬戶。
+1. 閣下需要連線至網際網絡以使用拉取請求中的「審查連結」。
+1. 每個議題需要**最多3個**社群審查。超出限額的審查結果將不會計算在閣下的進度中。
+
+## 使用方法
+
+請將以下的 `Markdown` 內容複製至議題中，並選中適用的項目。
+
+> ```markdown
+> - [ ] 未选中
+> - [x] 未选中
+> ```
+
+> 将会显示为
+
+> - [ ] 未选中
+> - [x] 已选中
 
 ```markdown
+# Community Review
+
 ## 基本要求
 - [ ] 已為該議題創建並連結了 Pull Request (拉取請求)。
 - [ ] 提交內容中路線已向公眾開放，或即將開放。由以下方式驗證：
