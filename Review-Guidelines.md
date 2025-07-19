@@ -7,6 +7,7 @@ This checklist helps ensure all community-submitted templates meet our standards
 1. Community review requires a valid GitHub account. This is useful when you need to redeem your subscription later.
 1. You need a connection to the (real) Internet to open the 'review link' in the Pull Request.
 1. Each issue needs **at most 3** community reviews. Any review exceeding the limit will not count towards your progress.
+1. Every valid review for an issue earns you 2 points. 
 
 ## Usage
 
@@ -62,6 +63,7 @@ Notes:
 1. 社区审核需要一个有效的 GitHub 账号。您在日后兑换订阅时亦会使用这个账号。
 1. 您需要连接至互联网以使用拉取请求中的「审核链接」。
 1. 每个议题需要**最多3个**社区审核。超出限额的审核结果将不会计算在您的进度中。
+1. 每个议题的有效审核计2积分。
 
 ## 使用方法
 
@@ -69,7 +71,7 @@ Notes:
 
 > ```markdown
 > - [ ] 未选中
-> - [x] 未选中
+> - [x] 已选中
 > ```
 
 > 将会显示为
@@ -117,20 +119,21 @@ Notes:
 1. 社群審查需要一个有效的 GitHub 賬戶。閣下在日後換領訂閱時亦會使用該賬戶。
 1. 閣下需要連線至網際網絡以使用拉取請求中的「審查連結」。
 1. 每個議題需要**最多3個**社群審查。超出限額的審查結果將不會計算在閣下的進度中。
+1. 每個議題的有效審查計2積分。
 
 ## 使用方法
 
 請將以下的 `Markdown` 內容複製至議題中，並選中適用的項目。
 
 > ```markdown
-> - [ ] 未选中
-> - [x] 未选中
+> - [ ] 未選中
+> - [x] 已選中
 > ```
 
-> 将会显示为
+> 將會顯示為
 
-> - [ ] 未选中
-> - [x] 已选中
+> - [ ] 未選中
+> - [x] 已選中
 
 ```markdown
 # Community Review
