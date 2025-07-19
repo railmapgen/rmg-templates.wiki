@@ -1,5 +1,7 @@
 This checklist helps ensure all community-submitted templates meet our standards for quality and accuracy.
 
+[Earn Subscriptions Through Community Reviews | 社群審核賺取訂閱 | 社区审核赢取订阅](https://github.com/railmapgen/railmapgen.github.io/wiki/Earn-Subscriptions-Through-Community-Reviews-%7C-社群審核賺取訂閱-%7C-社区审核赢取订阅)
+
 # English Version
 
 ## Before you start
@@ -116,10 +118,10 @@ Notes:
 
 ## 在開始之前
 
-1. 社群審查需要一个有效的 GitHub 賬戶。閣下在日後換領訂閱時亦會使用該賬戶。
-1. 閣下需要連線至網際網絡以使用拉取請求中的「審查連結」。
-1. 每個議題需要**最多3個**社群審查。超出限額的審查結果將不會計算在閣下的進度中。
-1. 每個議題的有效審查計2積分。
+1. 社群審核需要一个有效的 GitHub 賬戶。閣下在日後換領訂閱時亦會使用該賬戶。
+1. 閣下需要連線至網際網絡以使用拉取請求中的「審核連結」。
+1. 每個議題需要**最多3個**社群審核。超出限額的審核結果將不會計算在閣下的進度中。
+1. 每個議題的有效審核計2積分。
 
 ## 使用方法
 
